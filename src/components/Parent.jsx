@@ -6,12 +6,17 @@ const parent = () => {
     const [index, setIndex]=useState(0)
 
     const changeColor=()=>{
-        
+        // let next = index+1
+        // if(next===colors.length) {
+        //     next=0
+        // }
+        // setIndex(next)
+        setIndex((prey)=>(prev+1)%colors.length)
     }
   return (
     <div>
-        <Child color={color[0]}/>
-        <button>색상번경</button>
+        <Child color={colors[index]}/>
+        <button onClick={changeColor}>색상번경</button>
     </div>
   )
 }

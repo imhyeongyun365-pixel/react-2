@@ -2,11 +2,11 @@ import React , {useEffect,useState} from 'react'
 
 const Child = ({color}) => {
   
-    const [message, setMessage]=useState("색상이 번경되었습니다. red")
+    const [message, setMessage]=useState("")
 
     useEffect(()=>{
-        
-    },[])
+        setMessage('색상이 번경 되었습니다.')
+    },[color])
     return (
     <div>
         <h1>자식 요소</h1>
